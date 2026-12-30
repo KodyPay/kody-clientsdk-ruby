@@ -26,8 +26,6 @@ Available languages:
 
 The advantages of using the Kody Client library instead of a REST API are:
 - Maintained by Kody.
-- Built-in authentication and increased security.
-- Built-in retries.
 - Idiomatic for each language.
 - Quicker development.
 - Backwards compatibility with new versions.
